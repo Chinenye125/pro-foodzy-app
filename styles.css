@@ -9,6 +9,7 @@
 
  header{
     position: fixed;
+    z-index: 1;
     width: 100%;
     background-color: #fff; 
  }
@@ -216,6 +217,17 @@ form > span > img{
     text-transform: capitalize;
 }
 
+.catCard > h1{
+     font-size: large;
+     padding-top: 15px;
+     text-transform: capitalize;
+}
+
+.catCard > p{
+    font-size: small;
+    padding-top: 0.2rem;
+}
+
 .catCardWrapper{
     max-width: 1107px;
     margin: 2rem auto;
@@ -250,7 +262,7 @@ form > span > img{
     width: 100%;
 }
 
-/* responsive code  */
+/* responsive code navbar and banner */
 @media(min-width: 240px) and (max-width:500px){
     .hambuger{
         display: block;
@@ -258,20 +270,60 @@ form > span > img{
     }
 
     .innerNav{
-        width:( 100% - 40px);
+        width:calc( 100% - 40px);
     }
 
     .navRight{
+        border-block: 3px solid;
         display: none;
+        justify-content: center;
+        gap: 2rem;
+        height: 35vh;
+        position: absolute;
+        /* flex-direction: column; */
+        top: 8.5rem;
+        right: 1rem;
+        background-color: #c9bfbc;
+        width: 90%;
+        padding: 2rem;
+
+    }
+
+    .navIcons{
+        /* border: 2px solid; */
+        flex-direction: column;
+        width: 100%;
+        margin-top: 2rem;
+    }
+
+    form{
+        width: 100%;
+    }
+
+    .navIcons > a{
+        padding-bottom: 1rem;
+    }
+
+    #toggle:checked + .navRight{
+        display: block;
     }
 
     .catCardWrapper{
-       width:( 100% - 40px);
+       width:calc( 100% - 40px);
        flex-direction: column; 
     }
 
     .catCard{
         width: 100%;
+    }
+
+    .hero{
+        padding-top: 10rem;
+    }
+
+    .innerTopNav{
+        width:calc( 100% - 40px);
+        gap: 1rem;
     }
 }
 
@@ -342,8 +394,7 @@ form > span > img{
     border: none;
     font-size: 10px;
     color:white;
-    /* background-color: #F53E32; */
-    background-color: #310577;
+    background-color: #F53E32;
     text-transform: capitalize;
     padding: 0.4rem 0.7rem;
     margin: 4rem 0 0 1.5rem;
@@ -384,6 +435,7 @@ form > span > img{
     color: #adadad;
     font-weight: 600;
     text-transform: capitalize;
+    padding-bottom: 4px;
 }
 
 .sellerScrollCard > h1{
@@ -391,12 +443,15 @@ form > span > img{
     font-size: .8rem;
     text-transform: capitalize;
     font-weight: 600;
+    padding-bottom: 6px;
 }
+
 
 .priceTag{
     display: flex;
     gap: 10px;
     align-items: center;
+    padding-top: 10px;
 }
 
 .priceTag > span:nth-child(1){
@@ -414,6 +469,27 @@ form > span > img{
     text-transform: capitalize;
     font-family: "Quicksand", sans-serif;
     margin-bottom: .6rem;
+}
+
+.line{
+    /* border: 2px solid ; */
+    width: 100%;
+    height: 4px;
+    display: flex;
+    margin: 7px auto;
+    border-radius: 50px;
+    overflow: hidden;
+    /* background: transparent; */
+}
+
+.red{
+    background-color: red;
+    flex: 3;
+}
+
+.white{
+    background-color: #E9ECEF;
+    flex: 2;
 }
 
 .sellerScrollCard > button{
@@ -448,13 +524,14 @@ form > span > img{
         grid-template-columns: 1fr;
     }
 
-    .sellerCard, .sellerScrollCard{
+    .sellerCard, 
+    .sellerScrollCard{
         width: 100%;
     }
 
     .sellerWrapperScroll{
         width: 100%;
-        overflow-x: scroll;
+        /* overflow-x: scroll; */
         flex-direction: column;
     }
 }
@@ -679,6 +756,64 @@ form > span > img{
     border: none;
     gap: 3px;
     
+}
+
+/* styling for sec Five  */
+.chooseUsContainer{
+    width:1000px ;
+    margin: 0 auto;
+    padding: 10px 70px 120px 2px;
+}
+
+.content{
+    display: flex;
+    gap: 40px;
+    /* align-items: center; */
+    justify-content: start;
+}
+
+.chooseImage > img{
+    width: 1000px;
+    max-width: 100%;
+    border-radius: 20px;
+}
+
+.chooseUsContent > h2{
+     margin: 0 0 15px 0;
+     font-size: 28px;
+     font-weight: 500;
+}
+
+.chooseCard{
+    /* border: 2px solid; */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.chooseItems{
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    box-shadow: 5px 5px 2rem #d4d3d3;
+    border-radius: 12px;
+    z-index: 1;
+}
+
+.background{
+    width: 80px;
+    height: 80px;
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+    box-shadow: 5px 5px 2rem #d4d3d3;
+    z-index: 1;
+}
+
+.background > img{
+    width: 100%;
 }
 
 
